@@ -1,0 +1,43 @@
+body{
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(48, 196, 127);
+    font-family: Arial;
+    transition: 3s;
+}
+
+.main{
+    margin: 15% auto;
+    background-color: rgb(246, 239, 227);
+    height: 160px;
+    width: 600px;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    padding: 50px;
+    color: rgb(52, 53, 54);
+    transition: 3s;
+}
+
+h1{
+    border: 1px solid rgb(50, 49, 49);
+    border-radius: 5px;
+    width: auto;
+}
+button{
+    transition: 2s;
+    margin: auto;
+    padding: 10px 30px;
+    cursor: pointer;
+    border: none;
+    background-image: linear-gradient(to left, rgb(0, 0, 0), rgb(255, 132, 32));
+    border-radius: 25px;
+    color: white;
+    font-size: 30px;
+    width: 600px;
+    font-weight: 20px;
+}
+
+footer{
+    text-align: center;
+}
